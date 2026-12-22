@@ -8270,6 +8270,7 @@
         "blacknews",
         "newsplace",
         "sidenews",
+        "sportsnews",
         "newslight",
         "gamernews",
         "newscorp",
@@ -10191,6 +10192,36 @@
           "catgory": "General",
           "name": "SideNews",
           "preview": "https://demos.afthemes.com/morenews/sidenews/",
+          "tags": [
+            "free",
+            "magazine",
+            "child"
+          ],
+          "main_categories": [
+            "News & Media"
+          ],
+          "image_keywords": [
+            "journalism",
+            "press",
+            "media",
+            "news",
+            "magazine"
+          ]
+        }
+      }
+    },
+    "sportsnews": {
+      "data": "sportsnews",
+      "free": "morenews",
+      "premium": "morenews-pro",
+      "demodata": {
+        "default": {
+          "slug": "sportsnews",
+          "theme": "MoreNews",
+          "main_category": "News & Media",
+          "catgory": "General",
+          "name": "SportsNews",
+          "preview": "https://demos.afthemes.com/morenews/sportsnews/",
           "tags": [
             "free",
             "magazine",
